@@ -15,7 +15,7 @@
     "apollo-client": "^2.6.8",
     "graphql": "^14.5.4",
     "react-intl": "^3.11.0",
-    "typescript": "3.8.3",
+    "typescript": "3.9.7",
     "vtex.pixel-interfaces": "http://vtex.vtexassets.com/_v/public/typings/v1/vtex.pixel-interfaces@1.1.1/public/_types/react",
     "vtex.render-runtime": "http://vtex.vtexassets.com/_v/public/typings/v1/vtex.render-runtime@8.124.3/public/@types/vtex.render-runtime"
   },
@@ -35,6 +35,7 @@
     "minimatch": "3.1.5",
     "minimist": "1.2.8",
     "node-notifier": "8.0.2",
+    "node-releases": "2.0.44",
     "qs": "6.17.1",
     "tmpl": "1.0.5",
     "tough-cookie": "4.1.4",

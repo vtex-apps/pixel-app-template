@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Fixed
 
+- Pin `node-releases` to 2.0.44 so the react builder installs on builder-hub's Node 16
 - Restore the `uuid/v4` entrypoint on uuid 11.1.1 so deep imports keep working
 
 ### Changed
