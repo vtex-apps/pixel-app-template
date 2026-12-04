@@ -1,8 +1,8 @@
 {
-  "name": "LoginFastStorePixel",
-  "vendor": "demostoreb2c",
-  "version": "1.0.1-beta.0",
-  "title": "LoginFastStorePixel",
+  "name": "YOURAPPNAME",
+  "vendor": "vtex",
+  "version": "0.0.1",
+  "title": "CHANGEME",
   "description": "CHANGEME",
   "builders": {
     "react": "3.x",
@@ -14,7 +14,7 @@
     "vtex.pixel-interfaces": "1.x"
   },
   "settingsSchema": {
-    "title": "LoginFastStorePixel",
+    "title": "YOUR APP NAME",
     "type": "object",
     "properties": {
       "gtmId": {
